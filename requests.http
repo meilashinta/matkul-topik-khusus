@@ -1,0 +1,11 @@
+### Get all products
+GET http://localhost:3000/api/products
+
+### Get product by id (replace {{id}} with actual product id, e.g., 1)
+GET http://localhost:3000/api/products/{{id}}
+
+### Example using seeded data
+GET http://localhost:3000/api/products/1
+
+### Health check
+GET http://localhost:3000/health
